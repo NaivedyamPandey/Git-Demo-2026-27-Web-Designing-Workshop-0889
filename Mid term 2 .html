@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background: #d9eeee;
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        .container {
+            background: #d0e8e6;
+            width: 70%;
+            margin: auto;
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .form {
+            background: #e2f1ef;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            font-style: italic;
+            color: #263c46;
+        }
+
+        label {
+            font-size: 20px;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            border: none;
+            border-bottom: 2px solid lightgray;
+            background: transparent;
+            box-sizing: border-box;
+        }
+
+        .gender {
+            margin: 15px 0 30px;
+        }
+
+        button {
+            background: #512d40;
+            color: white;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            margin-top: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="form">
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Name</label>
+        <input class="input" type="text"
+        placeholder="Enter your name">
+
+        <label>Email</label>
+        <input class="input" type="email"
+        placeholder="Enter your email">
+
+        <label>Password</label>
+        <input class="input" type="password"
+        placeholder="Enter your password">
+
+        <label>Gender</label>
+
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <label>Course</label>
+
+        <select class="input">
+            <option>Select your course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>MCA</option>
+        </select>
+
+        <br>
+
+        <input type="checkbox">
+        <label>I agree to the terms and conditions</label>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+</div>
+
+</body>
+</html>
